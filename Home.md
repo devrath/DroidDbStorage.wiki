@@ -2,6 +2,7 @@
 | ---------------------- |
 | [**`What is Room Database`**]() |
 | [**`Layers of room database`**](https://github.com/devrath/verbose-room-database/wiki/Layers-of-room-database) |
+| [**`Scenarios to use room database`**](https://github.com/devrath/verbose-room-database/wiki/Layers-of-room-database) |
 | [**`Advantages of Room Database`**](https://github.com/devrath/verbose-room-database/wiki/Advantages-of-Room-Database) |
 
 
