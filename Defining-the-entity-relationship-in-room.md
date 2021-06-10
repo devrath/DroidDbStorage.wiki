@@ -4,6 +4,7 @@
 | [**`Complex way`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#complex-way) |
 | [**`Entity-relationship`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#entity-relationship) |
 | [**`Types of relationship`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#types-of-relationship) |
+| [**`Creating Helper Entities`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#types-of-relationship) |
 
 
 ### `Simple way` 
@@ -23,3 +24,5 @@ Using the way of entity-relationship, we can combine one or many tables into a s
 | One to One relationship | One object of an entity will refer another object of an entity |
 | One to Many relationship | One object of an entity will refer to many other objects of another entity |
 | Many to Many relationship | Many objects of one entity will refer to many other objects of another entity |
+
+### `Creating Helper Entities`
