@@ -1,8 +1,10 @@
 | **`Contents`** |
 | -------------- |
 | [`Annotations in Entity`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-entity) |
-| [`Annotations in Database`]() |
+| [`Annotations in Database`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-database) |
 
+
+***
 
 
 ## `Annotations in Entity`  
