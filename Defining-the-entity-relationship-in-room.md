@@ -1,8 +1,9 @@
 | Contents |
-| [**`Simple way`**]() |
-| [**`Complex way`**]() |
-| [**`Entity-relationship`**]() |
-| [**`Types of relationship`**]() |
+| -------- |
+| [**`Simple way`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#simple-way) |
+| [**`Complex way`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#complex-way) |
+| [**`Entity-relationship`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#entity-relationship) |
+| [**`Types of relationship`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#types-of-relationship) |
 
 
 ### `Simple way` 
