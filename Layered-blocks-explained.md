@@ -1,13 +1,13 @@
 | **`Contents`** |
 | -------------- |
-| [`Annotations in Entity`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-entity) |
-| [`Annotations in Database`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-database) |
+| [`Entity class`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-entity) |
+| [`Database class`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-database) |
 
 
 ***
 
 
-## `Annotations in Entity`  
+## `Entity class`  
 * `@Entity`
 * `@PrimaryKey`
 * `@ColumnInfo`
@@ -30,5 +30,9 @@ class Book(
 
 ***
 
-## `Annotations in Database`  
+## `Database class`  
 
+* Here we define the database version of the database
+* `@Database` annotation is used for our class ( w.k.r - our database class extends room database). The annotation accepts two params 
+  * Array of entity classes that we define.
+  * Version code for the database is added in this param.
