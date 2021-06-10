@@ -11,3 +11,10 @@
 
 ## **`Entities`**
 * We use the annotation `@entity` to mark the class as an entity class.
+* For each entity, a row is created in the `database` to hold items.
+* It represents the table within the database.
+
+## **`DAO`**
+* We use the annotation `@DAO` will mark the class as `data access object`.
+* DAO is the main component of the room responsible to define the methods that access the database.
+* They involve in getting the changes from the database and persist changes to the database.
