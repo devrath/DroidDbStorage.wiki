@@ -2,6 +2,7 @@
 | -------------- |
 | [`Entity class`](https://github.com/devrath/verbose-room-database/wiki/Layered-blocks-explained#entity-class) |
 | [`Database class`](https://github.com/devrath/verbose-room-database/wiki/Layered-blocks-explained#database-class) |
+| [`DAO class`](https://github.com/devrath/verbose-room-database/wiki/Layered-blocks-explained#database-class) |
 
 
 ***
