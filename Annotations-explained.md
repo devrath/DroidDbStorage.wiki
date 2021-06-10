@@ -1,6 +1,6 @@
 | **`Contents`** |
 | -------------- |
-| [`Annotations in Entity`]() |
+| [`Annotations in Entity`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-entity) |
 | [`Annotations in Database`]() |
 
 
