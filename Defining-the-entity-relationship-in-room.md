@@ -4,7 +4,7 @@
 | [**`Complex way`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#complex-way) |
 | [**`Entity-relationship`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#entity-relationship) |
 | [**`Types of relationship`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#types-of-relationship) |
-| [**`Creating Helper Entities`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#types-of-relationship) |
+| [**`Creating Helper Entities`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room#creating-helper-entities) |
 
 
 ### `Simple way` 
@@ -26,3 +26,6 @@ Using the way of entity-relationship, we can combine one or many tables into a s
 | Many to Many relationship | Many objects of one entity will refer to many other objects of another entity |
 
 ### `Creating Helper Entities`
+* Creating the helper entities enables us in making our work easier
+* One such example here is, There is `book` class and there is `genre` class. We create the helper entity class naming `BookAndGenre`. Here And we are referring one to one relationship.
+* Same example if we are referring one to many relationships. We call it `BookByGenre`.
