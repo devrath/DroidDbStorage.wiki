@@ -1,7 +1,7 @@
 | **`Contents`** |
 | -------------- |
-| [`Entity class`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-entity) |
-| [`Database class`](https://github.com/devrath/verbose-room-database/wiki/Annotations-explained#annotations-in-database) |
+| [`Entity class`](https://github.com/devrath/verbose-room-database/wiki/Layered-blocks-explained#entity-class) |
+| [`Database class`](https://github.com/devrath/verbose-room-database/wiki/Layered-blocks-explained#database-class) |
 
 
 ***
