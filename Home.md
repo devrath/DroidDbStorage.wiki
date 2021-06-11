@@ -9,5 +9,5 @@
 |  **`7`** | [**`Define a abstraction layer to use DAO`**](https://github.com/devrath/verbose-room-database/wiki/Define-a-abstraction-layer-to-use-DAO) |
 | **`8`** | [**`About using queries`**](https://github.com/devrath/verbose-room-database/wiki/About-using-queries) |
 | **`9`** | [**`Defining the entity relationship in room`**](https://github.com/devrath/verbose-room-database/wiki/Defining-the-entity-relationship-in-room) |
-
+| **`10`** | [**`Performing database operations in background thread`**](https://github.com/devrath/verbose-room-database/wiki/Performing-database-operations-in-background-thread) |
 
