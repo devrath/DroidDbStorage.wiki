@@ -5,6 +5,8 @@
 * Increase the version code of the database.
 * Add `.addMigrations(migration_2_3)` to the database builder method.
 * We have an option `.fallBackToDestrictiveMigration()` that will clear the existing database of the application.
+* We extend the `object` with `migration` that takes a previous version to newer version name.
+* If we use `JSON` to be stored we can use `Gson` to convert back and forth in migrate function.
 
 
 ```kotlin
