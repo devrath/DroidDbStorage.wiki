@@ -28,4 +28,31 @@ Using the way of entity-relationship, we can combine one or many tables into a s
 ### `Creating Helper Entities`
 * Creating the helper entities enables us in making our work easier
 * One such example here is, There is `book` class and there is `genre` class. We create the helper entity class naming `BookAndGenre`. Here And we are referring one to one relationship.
-* Same example if we are referring one to many relationships. We call it `BookByGenre`.
+* Same example if we are referring to `one to many relationships`. We call it `BookByGenre`.
+
+#### *`One to One Relationship`*
+
+```kotlin
+@Parcelize
+data class BookAndGenre(
+    @Embedded
+    val book: Book,
+    @Relation(parentColumn = "bookGenreId", entityColumn = "id")
+    val genre: Genre
+) : Parcelable
+```
+* `@Embeded` -> This allows you to build entities that are included or embedded in other entities. The `room` combines all the properties of book class along with the certain column which might be needed from the `genre` class.
+* If you have nested objects, the Room will flatten into one big object.
+* `@Relation` -> This allows linking between two keys from two tables. One from the parent table and the other from the child table.
+* By this way we can combine the tables easily instead of making them in the abstraction layer.
+
+#### *`One to Many Relationship`*
+```kotlin
+class BooksByGenre(
+    @Embedded
+    val genre: Genre,
+    @Relation(parentColumn = "id", entityColumn = "bookGenreId")
+    val books: List<Book>?
+)
+```
+The resultant list will be based on matching the keys `bookGenreId` & `id` of each table. If no matching id's then we get t null value
