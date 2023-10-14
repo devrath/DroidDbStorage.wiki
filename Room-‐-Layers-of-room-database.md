@@ -4,6 +4,7 @@
 | ------------ |
 | [Block diagram](https://github.com/devrath/DroidDbStorage/wiki/Room-%E2%80%90-Layers-of-room-database#block-diagram) |
 | [Classes Involved](https://github.com/devrath/DroidDbStorage/wiki/Room-%E2%80%90-Layers-of-room-database#classes-involved) |
+| [Layred blocks explained using code](https://github.com/devrath/DroidDbStorage/wiki/Room-%E2%80%90-Layers-of-room-database#layered-blocks-explained-using-code) |
 | [How the classes involved interact with each other](https://github.com/devrath/DroidDbStorage/wiki/Room-%E2%80%90-Layers-of-room-database#how-the-classes-involved-interact-with-each-other) |
 
 </div>
@@ -32,16 +33,16 @@
 * DAO is the main component of the room responsible for defining the methods that access the database.
 * They are involved in getting the changes from the database and persist changes to the database.
 
+
+
+## `Layered blocks explained using code`
+
 | **`Contents`** |
 | -------------- |
 | [`Entity class`](https://github.com/devrath/verbose-room-database/wiki/Layered-blocks-explained#entity-class) |
 | [`Database class`](https://github.com/devrath/verbose-room-database/wiki/Layered-blocks-explained#database-class) |
 | [`DAO class`](https://github.com/devrath/verbose-room-database/wiki/Layered-blocks-explained-using-code#dao-class) |
 
-
-***
-
-## `Layered blocks explained using code`
 
 ### `Entity class`  
 
