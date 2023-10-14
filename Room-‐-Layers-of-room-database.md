@@ -50,8 +50,6 @@
 * `@PrimaryKey` is the unique name provided for one column of a table. The primary key also helps in differentiating every object in the database.
 * With `@ColumnInfo` We can also provide a custom name for the column so that the table is created with that name.
 
-***
-
 ### `Database class`  
 
 * Here we define the database version of the database
