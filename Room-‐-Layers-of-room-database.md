@@ -41,8 +41,9 @@
 
 ***
 
+## `Layered blocks explained using code`
 
-## `Entity class`  
+### `Entity class`  
 
 * With the `@Entity`, we can provide the name for the table. 
 * `@PrimaryKey` is the unique name provided for one column of a table. The primary key also helps in differentiating every object in the database.
@@ -55,8 +56,8 @@
 * Here we define the database version of the database
 * `@Database` annotation is used for our class ( w.k.r - our database class extends room database). The annotation accepts two params 
   * Array of entity classes that we define.
-  * Version code for the database is added in this param.
-* If we don't use coroutines then we need to explicitly need to mention the `allowMainThreadQueries` thread because room by default cannot run in the `main `thread.
+  * Version code for the database is added in this parameter.
+* If we don't use coroutines then we need to explicitly mention the `allowMainThreadQueries` thread because room by default cannot run in the `main `thread.
 * We define a function that returns the instance of this class.
 * Then we add it in the application class and mention to access by lazy loading 
 
@@ -67,8 +68,8 @@
 * Abstract method to be a `suspend` method to be used in coroutines.
 * We can mention `@Query` and define a custom query on that abstract method.
 * We can mention `@Insert`, `@Update`, `@Delete` and define respective operations for the room database.
-* If we use `@Insert`, we have an option to mention a strategy to replace the row if an existing row is already added.
-* Add an `abstract` method in the database class we defined earlier that has the return type to the `DAO's` we defined.
+* If we use `@Insert`, we have the option to mention a strategy to replace the row if an existing row is already added.
+* Add an `abstract` method in the database class we defined earlier that has the return type to the `DAO`s` we defined.
 
 
 
