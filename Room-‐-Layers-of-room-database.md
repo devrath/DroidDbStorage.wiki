@@ -4,7 +4,7 @@
 | ------------ |
 | [Block diagram](https://github.com/devrath/DroidDbStorage/wiki/Room-%E2%80%90-Layers-of-room-database#block-diagram) |
 | [Classes Involved](https://github.com/devrath/DroidDbStorage/wiki/Room-%E2%80%90-Layers-of-room-database#classes-involved) |
-| [How the classes involved interact with each other]() |
+| [How the classes involved interact with each other](https://github.com/devrath/DroidDbStorage/wiki/Room-%E2%80%90-Layers-of-room-database#how-the-classes-involved-interact-with-each-other) |
 
 </div>
 
