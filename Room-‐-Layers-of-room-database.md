@@ -1,8 +1,18 @@
+|<div align="center">
+
+| **Contents** |
+| ------------ |
+| [Classes Involved]() |
+| [How the classes involved interact with each other]() |
+
+</div>
+
+
 <p align="center">
   <img width="440" height="310" src="https://github.com/devrath/verbose-room-database/blob/main/assets/room_architecture.png">
 </p>
 
-## `Classes Involded`
+## `Classes Involved`
 
 ### **`Database`**
 * We use the annotation `@database` to mark the class as a database class.
@@ -21,7 +31,6 @@
 * DAO is the main component of the room responsible for defining the methods that access the database.
 * They are involved in getting the changes from the database and persist changes to the database.
 
---------
 ## `How the classes involved interact with each other`
 
 <div align="center">
