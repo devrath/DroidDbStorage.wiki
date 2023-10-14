@@ -2,12 +2,13 @@
 
 | **Contents** |
 | ------------ |
+| [Block diagram]() |
 | [Classes Involved]() |
 | [How the classes involved interact with each other]() |
 
 </div>
 
-
+## `Block diagram`
 <p align="center">
   <img width="440" height="310" src="https://github.com/devrath/verbose-room-database/blob/main/assets/room_architecture.png">
 </p>
