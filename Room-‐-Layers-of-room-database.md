@@ -2,7 +2,7 @@
 
 | **Contents** |
 | ------------ |
-| [Block diagram]() |
+| [Block diagram](https://github.com/devrath/DroidDbStorage/wiki/Room-%E2%80%90-Layers-of-room-database#block-diagram) |
 | [Classes Involved]() |
 | [How the classes involved interact with each other]() |
 
