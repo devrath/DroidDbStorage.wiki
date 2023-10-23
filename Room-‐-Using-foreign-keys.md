@@ -50,7 +50,6 @@ data class Review(
     val bookId: String,
     val rating: Int,
     val notes: String,
-    // val entries: List<ReadingEntry>,
     @TypeConverters(DateConverter::class)
     val lastUpdatedDate: Date
 ) : Parcelable
